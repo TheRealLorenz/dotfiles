@@ -1,1 +1,1 @@
-[[ -d "$HOME/.cargo" ]] && source "$HOME/.cargo/env"
+[[ -f "$HOME/.cargo/env" ]] && source "$HOME/.cargo/env"

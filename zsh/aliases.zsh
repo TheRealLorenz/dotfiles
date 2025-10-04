@@ -88,15 +88,15 @@ gbd() {
 
 # Git branch checkout
 gbc() {
-  other_branches=$(git branch | grep -v "^\*")
+  all_branches=$(git branch -a | grep -v "^\*")
 
-  [[ -z $other_branches ]] \
+  [[ -z $all_branches ]] \
       && echo "No branch to checkout" \
       && return 1
 
-  echo $other_branches \
-      | gum choose \
-      | xargs git checkout
+  selected=$(gum filter $all_branches)
+
+  echo $selected
 }
 
 # Git add
