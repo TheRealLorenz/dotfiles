@@ -1,4 +1,6 @@
-theme = catppuccin-mocha
+theme = Catppuccin Mocha
 macos-option-as-alt = left
 font-family = Liga SFMono Nerd Font
-# font-thicken = true
+font-thicken = true
+window-inherit-font-size = false
+font-size = 13

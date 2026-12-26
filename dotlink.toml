@@ -1,26 +1,12 @@
-[[linux]]
-names = []
+[[presets.macOS]]
+names = [ 'zsh', 'starship.toml', 'ghostty', 'templates', 'yazi' ]
 to = '~/.config'
 
-[[macOS]]
-names = [ 'zsh', 'starship.toml', 'ghostty', 'helix', 'templates' ]
-to = '~/.config'
-
-[[macOS]]
-name = 'rc.zsh'
+[[presets.macOS]]
+names = ['rc.zsh', 'tmux.conf']
 to = '~/'
-rename = '.zshrc'
+rename = ['.zshrc', '.tmux.conf']
 
-[[macOS]]
-name = 'tmux.conf'
-to = '~/'
-rename = '.tmux.conf'
-
-[[macOS]]
-name = 'scripts'
+[[presets.macOS]]
+names = 'scripts'
 to = '~/.local'
-
-[[macOS]]
-name = 'plot.gnu'
-to = '~/'
-rename = ".gnuplot"
